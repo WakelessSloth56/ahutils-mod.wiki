@@ -1,1 +1,1 @@
-Welcome to the ahutils-mod wiki!
+https://wiki.auioc.com/view/Minecraft:Mod/AHUtils
